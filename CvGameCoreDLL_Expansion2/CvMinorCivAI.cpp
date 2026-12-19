@@ -1,5 +1,5 @@
 /*	-------------------------------------------------------------------------------------------------------
-	© 1991-2012 Take-Two Interactive Software and its subsidiaries.  Developed by Firaxis Games.  
+	1991-2012 Take-Two Interactive Software and its subsidiaries.  Developed by Firaxis Games.  
 	Sid Meier's Civilization V, Civ, Civilization, 2K Games, Firaxis Games, Take-Two Interactive Software 
 	and their respective logos are all trademarks of Take-Two interactive Software, Inc.  
 	All other marks and trademarks are the property of their respective owners.  
@@ -2059,7 +2059,7 @@ void CvMinorCivAI::DoWarmongerAggression()
 		// Scale aggression by how much the CS dislikes the player.
 		// Influence starts at 0 (neutral); negative = hostile. Range roughly 0 to -60.
 		int iHatred = max(0, -GetBaseFriendshipWithMajor(ePlayer));
-		// Neighbors: 5–15%. Close: 2–8%.
+		// Neighbors: 5-15%. Close: 2-8%
 		int iChance = (eProximity == PLAYER_PROXIMITY_NEIGHBORS) ? (5 + (iHatred / 6)) : (2 + (iHatred / 10));
 		if (GC.getGame().getJonRandNum(100, "CS Warmonger Aggression") < iChance)
 		{
